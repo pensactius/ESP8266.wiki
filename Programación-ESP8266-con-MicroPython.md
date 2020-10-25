@@ -1,4 +1,6 @@
-# Qué es MicroPython (_extraído de [Python for Undergraduate Engineers](https://pythonforundergradengineers.com/what-is-MicroPython.html)_)
+(_extraído de [Python for Undergraduate Engineers](https://pythonforundergradengineers.com/what-is-MicroPython.html)_)
+
+# Qué es MicroPython 
 
 MicroPython es una versión de Python diseñada para ejecutarse en microcontroladores de bajo consumo. Normalmente Python se ejecuta en un ordenador de mesa o portátil (o también en grandes servidores). En comparación con un ordenador de mesa o portátil un microcontrolador es mucho más pequeño, barato y menos potente. Una versión "normal" de Python no podría ejecutarse en un microcontrolador, ya que Python de por sí requiere de más potencia, memoria RAM y disco duro de las que un microcontrolador puede ofrecer.
 
