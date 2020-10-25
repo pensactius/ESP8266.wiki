@@ -41,4 +41,29 @@ Recuerdo el pinout de esta placa:
 
 Lo primero que se necesita es descargar el fichero .bin correspondiente al firmware más reciente de MicroPython. Puedes descargarlo desde la [página de descargas de MicroPython](http://micropython.org/download/esp8266/).
 
-Yo usaré la última versión estable a fecha de escribir estas líneas: [esp8266-20200911-v1.13.bin](http://micropython.org/resources/firmware/esp8266-20200911-v1.13.bin)
+Yo usaré la última versión estable a fecha de escribir estas líneas
+* [esp8266-20200911-v1.13.bin](http://micropython.org/resources/firmware/esp8266-20200911-v1.13.bin)
+
+## Cargar el firmware
+
+Una vez descargado el fichero del firmware hay que cargarlo al dispositivo ESP8266. Hay dos pasos involucrados en este proceso: primero hay que poner el dispositivo en modo _boot-loader_ y segundo deberás copiar el firmware a la placa. Los pasos concretos para realizar estos dos pasos dependen de la placa a usar y deberás consultar la documentación de esta para los detalles. 
+
+Si tienes una placa con conector USB y conversor USB-serie integrado, con los pines DTR y RTS cableados de una forma determinada, entonces cargar el firmware debería ser tarea fácil, ya que los dos pasos se realizan automáticamente. Placas como la Adafruit Feather HUZZAH y NodeMCU incluyen estas características.
+
+En esta sección describiré los pasos que he usado en mi versión de NodeMCU. Para maximizar las opciones de éxito a la hora de subir el firmware es recomendable __primero borrar toda la flash__ del dispositivo __antes de subir el firmware de MicroPython__.
+
+Utilizaremos la herramienta _esptool.py_ para subir el firmware a la placa. Puedes encontrar esta herramienta en [https://github.com/espressif/esptool/](https://github.com/espressif/esptool), or instalarla usando pip (deberás tener Python instalado antes en tu ordenador):
+
+`pip install esptool`
+
+Las versiones 1.3 en adelante soportan tanto Python 2.7 como Python 3.4 (o posteriores).
+
+Con _esptool.py_ puedes borrar la flash con el siguiente comando:
+
+`espool.py --port /dev/ttyUSB0 erase_flash`
+
+Y cargar el firmware usando:
+
+`esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 esp8266-20200911-v1.13.bin`
+
+Probablemente deberás cambiar el "puerto" dependiendo del puerto USB al que hayas conectado la placa y el  Sistema Operativo (en Windows será algo como COM3 o COM4, etc.). También puede que debas reducir la velocidad de transferencia "--baud" si obtienes errores al cargar el firmware (i.e. reducir a 115200). El nombre y ruta del archivo de firmware también debe coincidir con el que tengas.
