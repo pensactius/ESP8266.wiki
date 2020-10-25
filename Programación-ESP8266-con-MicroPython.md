@@ -60,7 +60,7 @@ Las versiones 1.3 en adelante soportan tanto Python 2.7 como Python 3.4 (o poste
 
 Con _esptool.py_ puedes borrar la flash con el siguiente comando:
 
-`espool.py --port /dev/ttyUSB0 erase_flash`
+`esptool.py --port /dev/ttyUSB0 erase_flash`
 
 Y cargar el firmware usando:
 
