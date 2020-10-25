@@ -41,4 +41,4 @@ Recuerdo el pinout de esta placa:
 
 Lo primero que se necesita es descargar el fichero .bin correspondiente al firmware más reciente de MicroPython. Puedes descargarlo desde la [página de descargas de MicroPython](http://micropython.org/download/esp8266/).
 
-En este artículo usaremos el fichero de firmware [esp8266-20200911-v1.13.bin](http://micropython.org/resources/firmware/esp8266-20200911-v1.13.bin)
+Yo usaré la última versión estable a fecha de escribir estas líneas: [esp8266-20200911-v1.13.bin](http://micropython.org/resources/firmware/esp8266-20200911-v1.13.bin)
