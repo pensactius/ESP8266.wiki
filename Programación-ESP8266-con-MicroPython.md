@@ -35,4 +35,4 @@ Como ya se vio en la [Introducción](), yo uso una [versión de NodeMCU algo dif
 
 Recuerdo el pinout de esta placa:
 
-[NodeMCU pinout](https://i.pinimg.com/originals/79/31/7b/79317b1e30906ca7ca730c9fc887b4e3.png)
+![NodeMCU pinout](https://i.pinimg.com/originals/79/31/7b/79317b1e30906ca7ca730c9fc887b4e3.png)
