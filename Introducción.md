@@ -1,4 +1,4 @@
-_EN CONSTRUCCIÓN_
+_EN CONSTRUCCIÓN (Información extraída de [Random Nerd Tutorials](https://randomnerdtutorials.com/getting-started-with-esp8266-wifi-transceiver-review/))_
 
 # Introducción
 Cuando pensamos en una placa basada en microcontrolador para nuestros proyectos lo primero que pensamos es en usar Arduino. Es sencilla de usar, barata y ofrece gran cantidad de E/S digital y analógico.
@@ -10,42 +10,55 @@ Arduino ofrece un número considerable de E/S digital y analógico que satisface
 Aunque la familia MKR de Arduino es una buena opción, en esta serie de artículos nos centraremos en una alternativa más económica: la ESP8266 
 
 # Introduciendo ESP8266
-La gama [ESP8266](https://www.espressif.com/en/products/hardware/ESP8266/overview) es en realidad una serie de microcontroladores producidos por Espressif Systems en Shangai. Hay disponibles varios módulos basados en ESP8266 de coste muy bajo.
+El ESP8266 es un módulo WiFi de coste muy bajo (unos 2€-4€).La gama [ESP8266](https://www.espressif.com/en/products/socs/esp8266) es en realidad una serie de microcontroladores producidos por Espressif Systems en Shangai. Hay disponibles varios módulos basados en ESP8266 de coste muy bajo. Se puede controlar diferentes entradas y salidas igual que se haría con un Arduino, pero con WiFi incorporado.
 
-En la figura podemos encontrar el pinout de la placa que veremos: [ESP-WROOM-32](https://es.aliexpress.com/item/4000343057472.html?spm=a2g0s.9042311.0.0.87e463c0axFuLx)
-![ESP-WROOM-32 pinout](https://components101.com/sites/default/files/component_pin/ESP8266-Pinout.png)
+### ¿Qué se puede hacer con un módulo tan barato? ###
 
-El ESP8266 es una actualización del chip [ESP8266](https://www.espressif.com/en/products/hardware/esp8266ex/overview) (usado en placas como la Wemos [D1 mini](../../../Wemos-D1-mini/wiki)). El ESP8266 introduce una serie de mejoras respecto al ESP8266. Ofrece tanto Bluetooth BLE (Bluetooth Low Energy) como WiFi (el 8266 sólo tiene WiFi). Es más rápido y de doble núcleo. Es capaz de operar en modo potencia-ultra-baja, lo que le permite consumir muy poca batería.
+* Crear un servidor web
+* Enviar peticiones HTTP
+* Controlar salidas
+* Leer entradas e interrupciones
+* Enviar e-mails
+* _Postear_ tweets
 
-Otras características del módulo ESP8266:
-* Hasta 18 ADC (entradas analógicas) con 12-bit de resolución
-* Dos DAC (Digital Analog Converter)
-* 10 sensores capacitativos (sensor de contacto)
-* Cuatro canales SPI
-* Dos interfaces I2C
-* Dos interfaces I2S (para audio digital)
-* Tres UARTs para comunicaciones serie
-* Hasta 8 canales IR de control remoto
-* Hasta 16 canales de LED PWM (pulse width modulation)
-* Sensor integrado efecto HAL (sensor de campo magnético)
-* Pre-amplificador analógico de potencia-ultra-baja
+El siguiente tutorial (en inglés) explica [cómo crear un servidor web](https://randomnerdtutorials.com/esp8266-web-server/) con ESP8266.
 
-Hay que tener en cuenta que algunos pines del ESP8266 comparten las funcionalidades anteriormente mencionadas, así que no todas ellas están disponibles simultáneamente.
+# Especificaciones del ESP8266
+
+* Voltaje de operación 3.3V
+* WiFi 802.11/b/g/n integrado
+* MCU Xtensa 1 Core de 32-bits
+* Frecuencia de trabajo típica de 80 MHz
+* 16 Entrada/Salida digital (en la práctica queda reducido normalmente a unos 11)
+* 1 ADC (analógico)
+* 1 canal SPI
+* 1 interfaz I2C (por software)
+* 1 interfaz I2S (para audio digital)
+* 1 UART para comunicaciones serie
+* 4 MB de Memoria Flash (típico en NodeMCU, el módulo ESP8266 soporta hasta 16 MB)
+* PCB Antena
+* Hasta 8 canales de LED PWM (pulse width modulation)
+
+El ESP8266 tiene una versión mejorada - el [ESP32](../ESP32-intro/wiki/Introducción). El ESP32 combina WiFi y Bluetooth y tiene un MCU de doble núcleo.
+
+* TODO: [ESP32 vs ESP8266 - Pros y Cons ](https://makeradvisor.com/esp32-vs-esp8266/)
 
 # Módulos ESP8266
-Hay una gran variedad de módulos basados en el chip ESP8266, de la misma forma que hay varios módulos Arduino basados en chip AVR (Arduino UNO, nano, etc.).
+Hay una gran variedad de módulos basados en el chip ESP8266, de la misma forma que hay varios módulos Arduino basados en chip AVR (Arduino UNO, nano, etc.). En la siguiente figura (extraída de _Random Nerd Tutorials_) podemos ver algunas variantes:
 
-La mayoría de estas placas están basadas en el chip ESP8266-WROOM.
+![](https://i2.wp.com/randomnerdtutorials.com/wp-content/uploads/2015/01/esp8266-different-modules.jpg?w=576&ssl=1)
 
-Las placas ESP8266 DEV KIT y ESP8266 NODEMCU son bastante populares y disponibles en Amazon y Aliexpress.
+El módulo ESP-12E es muy común, usada en la placa [Wemos D1 mini](https://es.aliexpress.com/item/32651747570.html?spm=a2g0o.productlist.0.0.c77d389cluQc5v&algo_pvid=b1ab46b7-5b04-4a37-a1aa-eb10d0f8852d&algo_expid=b1ab46b7-5b04-4a37-a1aa-eb10d0f8852d-0&btsid=0bb0623016036225602113486e497f&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_) o [NodeMCU](https://es.aliexpress.com/item/32647690484.html?spm=a2g0o.productlist.0.0.579877f9Dei47n&algo_pvid=32ad6f9d-35df-4dff-8d65-8ef3e991055d&algo_expid=32ad6f9d-35df-4dff-8d65-8ef3e991055d-0&btsid=0bb0624016036228241431590e0af6&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_)).
 
-Adafruit tiene la placa [HUZZAH32](https://www.adafruit.com/product/3405).
+Las diferencias principales entre las diferentes placas basadas en ESP8266 es cuánta flash tiene, como están conectados los pines GPIO (General Purpose Input Output/Entrada Salida de Propósito General) al mundo exterior y si tiene conversor USB-Serie integrado para poder programar directamente desde el USB del ordenador.
 
-Sparkfun tiene la placa [ESP8266-Thing](https://www.adafruit.com/product/3405).
+En este tutorial nombraremos los pines usando los nombres del chip (i.e. GPIO0) y no el nombre en la placa. No Debería ser difícil encontrar qué pin corresponde a tu placa en particular.
 
-Y luego está la placa [ESP8266-Cam](https://es.aliexpress.com/item/33015018296.html?spm=a2g0o.cart.0.0.2ed13c00HDuzSO&mp=1) que integra una pequeña cámara de vídeo y microSD junto con el chip ESP8266. Esta placa requiere un adaptador FTDI para poder programarla ya que no dispone de USB integrado.
+Personalmente, yo uso una [versión de NodeMCU algo diferente](https://es.aliexpress.com/item/32961770187.html?spm=a2g0o.productlist.0.0.4ce04083dt2qtX&algo_pvid=be0668b3-9745-446a-8c7e-6ae607acd3b6&algo_expid=be0668b3-9745-446a-8c7e-6ae607acd3b6-16&btsid=0bb0623216036226112982363eb8b5&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_), pero tiene exactamente las mismas funcionalidades que el resto de placas tipo NodeMCU.
 
-Es importante entender que aunque estas placas comparten características no todas tienen el mismo "pinout". En nuestros experimentos, me referiré a la función del pin (i.e. GPIO 4) en lugar del número de pin. Esto permitirá usar otras placas a las que uso yo.
+A continuación podemos ver el pinout de esta placa:
+
+![NodeMCU pinout](https://i.pinimg.com/originals/79/31/7b/79317b1e30906ca7ca730c9fc887b4e3.png)
 
 # Programando el ESP8266
 El ESP8266 se puede programar desde diferentes entornos de desarrollo. Se puede programar tanto en C++ (como en Arduino) o en MicroPython.
