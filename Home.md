@@ -4,7 +4,7 @@ _En construcción_
 
 Contenidos
 
-* [Introducción y Programación con Arduino](../Introducción)
-* [Programación ESP8266 con MicroPython](../Programación-ESP8266-con-MicroPython)
+* [Introducción y Programación con Arduino](Introducción)
+* [Programación ESP8266 con MicroPython](Programación-ESP8266-con-MicroPython)
 
 
