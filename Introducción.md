@@ -35,7 +35,7 @@ El siguiente tutorial (en inglés) explica [cómo crear un servidor web](https:/
 * 1 interfaz I2C (por software)
 * 1 interfaz I2S (para audio digital)
 * 1 UART para comunicaciones serie
-* 4 MB de Memoria Flash (típico en NodeMCU, el módulo ESP8266 soporta hasta 16 MB)
+* 4 MB de Memoria Flash normalmente el placas NodeMCU (En sí el ESP8266 soporta hasta 16 MB)
 * PCB Antena
 * Hasta 8 canales de LED PWM (pulse width modulation)
 
