@@ -1,4 +1,4 @@
-(_extraído de [Python for Undergraduate Engineers](https://pythonforundergradengineers.com/what-is-MicroPython.html)_)
+(_extraído de [Python for Undergraduate Engineers](https://pythonforundergradengineers.com/what-is-micropython.html)_)
 
 # Qué es MicroPython 
 
