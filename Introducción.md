@@ -117,16 +117,15 @@ A continuación deberás usar esta nueva entrada para descargar las placas ESP82
 * Esto instalará las placas ESP8266 en el IDE de Arduino.
 
 Ahora en el apartado de Placa: deberás ver las placas basadas en ESP8266. Deberás seleccionar la correspondiente (o una equivalente). Nosotros trabajaremos con una placa tipo NodeMCU, así que seleccionaremos 
-*NodeMCU 1.0 (ESP-12E Module)
+* NodeMCU 1.0 (ESP-12E Module)
 
 Si utilizas la placa WeMos D1 Mini deberás seleccionar
-*LOLIN(WEMOS) D1 R2 & mini
-
+* LOLIN(WEMOS) D1 R2 & mini
 
 # Conexiones
-Para los próximos experimentos usaremos el siguiente conexionado (extraído de la página *randomnerdnutorials.com*). Como se mencionó antes, nos referimos a los pines por su nombre GPIO, no por por los números en la placa, pues puede variar en las diferentes placas ESP8266.
+Para los próximos experimentos usaremos el siguiente conexionado (extraído de la página _randomnerdnutorials.com_). Como se mencionó antes, nos referimos a los pines por su nombre GPIO, no por por los números en la placa, pues puede variar en las diferentes placas ESP8266.
 
-![Conexiones experimentos]https://i2.wp.com/randomnerdtutorials.com/wp-content/uploads/2015/09/esp8266-blinking-led-arduino-ide_bb.png?w=930&ssl=1)
+![Conexiones experimentos](https://i2.wp.com/randomnerdtutorials.com/wp-content/uploads/2015/09/esp8266-blinking-led-arduino-ide_bb.png?w=930&ssl=1)
 
 # Hola Mundo - Parpadeo ESP8266
 Vamos a realizar el típico proyecto "Hola Mundo" para microcontroladores: un LED que parpadea. El clásico programa *Blink* para ESP8266 sería el siguiente:
@@ -149,17 +148,20 @@ void loop() {
 
 }
 ```
-Hemos usado el GPIO 2 porque en algunas placas ESP8266 está conectada a un LED interno (como sucede con en placas Arduino con el pin 13). Aunque no siempre es el caso, en nuestra placa, por ejemplo no hay LED interno y hemos tenido que conectar un LED externo al GPIO 2 mediante su correspondiente resistencia.
+Hemos usado el GPIO 2 porque tanto en la NodeMCU como en la WeMos está conectado a un LED interno (como sucede con en placas Arduino con el pin 13). Fíjate que el LED interno y el LED que has conectado a D4 (GPIO2) se encienden y apagan alternativamente. Eso es así porque, tal como está conectado el LED interno en la placa, cuando GPIO2 está a _HIGH_ el led interno se apaga y viceversa.
+
 Además hemos hecho uso del monitor serie para mostrar el estado del LED. Fíjate que hemos usado una velocidad de transferencia mayor. Es común en placas ESP8266 usar velocidades serie de 115200 baudios.
 
 # Subir el programa
-Después de teclear el programa deberás compilarlo y subirlo a la placa ESP8266. Con las placas basadas en Arduino es tan simple como pulsar el botón *Subir* y ambos se ejecutan automáticamente. Con placas basadas en ESP, no obstante, es posible que requieran de un paso adicional.
+Después de teclear el programa deberás compilarlo y subirlo a la placa ESP8266. Observarás que tarda algo más en compilar programas para ESP8266 que para Arduino. En el caso de la placa NodeMCU y WeMos ambos procesos son automáticos.
 
-Comienzas igual, dándole al botón de *Subir* y comienza la compilación. Observarás que tarda algo más en compilar programas para ESP8266 que para Arduino. Observa el estado en la parte inferior del IDE de Arduino. Cuando finalice el proceso de compilación aparecerá el mensaje `"Conectando"`, seguido de unos puntos.
+Con otras placas ESP8266, o si tienes problemas subiendo el programa, es posible que requiera de un paso adicional.
 
-Cuando veas esto, pulsa el botón BOOT (a veces pone *IO0*) y mantenlo apretado hasta que aparezca el progreso de subida.
+Comienzas igual, dándole al botón de *Subir* y comienza la compilación. Observa el estado en la parte inferior del IDE de Arduino. Cuando finalice el proceso de compilación aparecerá el mensaje `"Conectando"`, seguido de unos puntos.
 
-![BOOT, EN](https://i1.wp.com/dronebotworkshop.com/wp-content/uploads/2020/04/ESP8266-buttons.jpg?w=768&ssl=1)
+Cuando veas esto, pulsa el botón BOOT/FLASH y mantenlo apretado hasta que aparezca el progreso de subida.
+
+![BOOT/FLASH](https://i.stack.imgur.com/FMur3.png)
 
 Cuando el programa termine de subirse a la placa puede que necesites pulsar el botón *ENABLE* o *RESET* (algunas placas no necesitan este paso).
 
