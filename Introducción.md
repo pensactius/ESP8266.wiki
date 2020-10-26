@@ -100,11 +100,12 @@ Para instalar las placas ESP8266 sigue estos pasos:
 * Deberías estar en la pestaña Ajustes del cuadro de diálogo Preferencias.
 * Busca el apartado “Gestor de URLs Adicionales de Tarjetas”.
 * Si ya hay texto en ese cuadro de texto añade una coma al final de este y continúa con el siguiente paso.
-* Pega el siguiente enlace en el cuadro de texto – https://arduino.esp8266.com/stable/package_esp8266com_index.json
+* Pega el siguiente enlace en el cuadro de texto
+> * http://arduino.esp8266.com/stable/package_esp8266com_index.json
 * Haz Clic en el botón OK para guardar los cambios.
 
 Debería quedar algo así:
-![](https://github.com/pensactius/ESP8266-intro/blob/main/wiki/arduino-preferencias.PNG)
+![](https://i2.wp.com/randomnerdtutorials.com/wp-content/uploads/2019/07/Install-ESP8266-Board-add-on-in-Arduino-IDE-enter-URL.png?w=722&ssl=1)
 
 A continuación deberás usar esta nueva entrada para descargar las placas ESP8266 al IDE de Arduino:
 * En el IDE de Arduino haz clic en el menú Herramientas.
@@ -112,17 +113,20 @@ A continuación deberás usar esta nueva entrada para descargar las placas ESP82
 * Se abrirá un submenú cuando selecciones la entrada Placa:.
 * En la parte superior del submenu aparece Gestor de Tarjetas... Haz clic en éste para abrir el cuadro de diálogo Gestor de Tarjetas.
 * En el filtro de búsqueda teclea “ESP8266”.
-* Deberías encontrar “ESP8266 by Espressif Systems”. Selecciona esta entrada y haz clic en el botón Instalar.
+* Deberías encontrar “ESP8266 by Espressif Community”. Selecciona esta entrada y haz clic en el botón Instalar.
 * Esto instalará las placas ESP8266 en el IDE de Arduino.
 
-Ahora en el apartado de Placa: deberás ver las placas basadas en ESP8266. Deberás seleccionar la correspondiente (o una equivalente). Nosotros trabajaremos con la placa ESP_WROOM-32D, así que seleccionaremos `"ESP8266 DEV Module"`.
+Ahora en el apartado de Placa: deberás ver las placas basadas en ESP8266. Deberás seleccionar la correspondiente (o una equivalente). Nosotros trabajaremos con una placa tipo NodeMCU, así que seleccionaremos 
+*NodeMCU 1.0 (ESP-12E Module)
 
-# Conexiones para los Experimentos
-Para los próximos experimentos usaremos el siguiente conexionado (extraído de la página *dronebotworkshop.com*). Como se mencionó antes, nos referimos a los pines por su nombre GPIO, no por por los números en la placa, pues puede variar en las diferentes placas ESP8266.
+Si utilizas la placa WeMos D1 Mini deberás seleccionar
+*LOLIN(WEMOS) D1 R2 & mini
 
-![Conexiones experimentos](https://i0.wp.com/dronebotworkshop.com/wp-content/uploads/2020/04/ESP8266-hookup.jpeg?w=768&ssl=1)
 
-La resistencia para proteger el LED será la típica de 220 o 330 ohms. El cuadradito de color naranja es un sensor de tacto. Cualquier objeto metálico conectado con un cable bastará. Aunque si quieres, por ahora, lo puedes ignorar. Por ahora, únicamente necesitaremos el LED, así que si quieres puedes ignorar las conexiones `GPIO 0` y `GPIO 4`.
+# Conexiones
+Para los próximos experimentos usaremos el siguiente conexionado (extraído de la página *randomnerdnutorials.com*). Como se mencionó antes, nos referimos a los pines por su nombre GPIO, no por por los números en la placa, pues puede variar en las diferentes placas ESP8266.
+
+![Conexiones experimentos]https://i2.wp.com/randomnerdtutorials.com/wp-content/uploads/2015/09/esp8266-blinking-led-arduino-ide_bb.png?w=930&ssl=1)
 
 # Hola Mundo - Parpadeo ESP8266
 Vamos a realizar el típico proyecto "Hola Mundo" para microcontroladores: un LED que parpadea. El clásico programa *Blink* para ESP8266 sería el siguiente:
