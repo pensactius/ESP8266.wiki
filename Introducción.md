@@ -56,18 +56,38 @@ En este tutorial nombraremos los pines usando los nombres del chip (i.e. GPIO0) 
 
 Personalmente, yo uso una [versión de NodeMCU algo diferente](https://es.aliexpress.com/item/32961770187.html?spm=a2g0o.productlist.0.0.4ce04083dt2qtX&algo_pvid=be0668b3-9745-446a-8c7e-6ae607acd3b6&algo_expid=be0668b3-9745-446a-8c7e-6ae607acd3b6-16&btsid=0bb0623216036226112982363eb8b5&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_), pero tiene exactamente las mismas funcionalidades que el resto de placas tipo NodeMCU.
 
-A continuación podemos ver el pinout de esta placa:
+# ESP8266 Pinout
 
-![NodeMCU pinout](https://i.pinimg.com/originals/79/31/7b/79317b1e30906ca7ca730c9fc887b4e3.png)
+Las placas más extendidas a fecha de escribir estas líneas son la [WeMos D1 Mini](https://es.aliexpress.com/item/32651747570.html?spm=a2g0o.productlist.0.0.c77d389cluQc5v&algo_pvid=b1ab46b7-5b04-4a37-a1aa-eb10d0f8852d&algo_expid=b1ab46b7-5b04-4a37-a1aa-eb10d0f8852d-0&btsid=0bb0623016036225602113486e497f&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_) y la [NodeMCU](https://es.aliexpress.com/item/32647690484.html?spm=a2g0o.productlist.0.0.579877f9Dei47n&algo_pvid=32ad6f9d-35df-4dff-8d65-8ef3e991055d&algo_expid=32ad6f9d-35df-4dff-8d65-8ef3e991055d-0&btsid=0bb0624016036228241431590e0af6&ws_ab_test=searchweb0_0,searchweb201602_,searchweb201603_). Mostraremos el pinout de ambas placas.
 
-# Programando el ESP8266
+## ESP-12E NodeMCU Kit Pinout
+
+A continuación se muestra el pinout de la ESP-12E NodeMCU:
+
+![](https://i2.wp.com/randomnerdtutorials.com/wp-content/uploads/2019/05/ESP8266-NodeMCU-kit-12-E-pinout-gpio-pin.png?w=817&ssl=1)
+
+## WeMos D1 Mini Pinout
+
+Este es el pinout de la WeMos D1 Mini:
+
+![](https://i2.wp.com/randomnerdtutorials.com/wp-content/uploads/2019/05/ESP8266-WeMos-D1-Mini-pinout-gpio-pin.png?w=715&ssl=1)
+
+Es recomendable echar un vistazo a esta guía de los pines ESP8266 que muestra en detalle la función de cada GPIO y cómo usarlos:
+
+* TODO: [Referencia pinout ESP8266 - ¿Qué pins GPIO usar?](https://randomnerdtutorials.com/esp8266-pinout-reference-gpios/)
+
+
+# Programando el ESP8266 con Arduino
+
 El ESP8266 se puede programar desde diferentes entornos de desarrollo. Se puede programar tanto en C++ (como en Arduino) o en MicroPython.
 
-Para obtener el máximo de características del ESP8266 Espressif provee del [Espressif IoT Development Framework](https://docs.espressif.com/projects/esp-idf/en/stable/index.html), o ESP-IDF.
+Para obtener el máximo de características del ESP8266 Espressif provee del [Espressif ESP8266 RTOS SDK (IDF Style)](https://docs.espressif.com/projects/esp8266-rtos-sdk/en/latest/).
 
 Para principiantes, la mejor forma de comenzar es usando el [IDE de Arduino](https://www.arduino.cc/en/main/software). Aunque no es el mejor entorno para el ESP8266, tiene la ventaja de ser una aplicación que conocemos muy bien y fácil de programar.
 
-Usaremos el entorno Arduino para nuestros experimentos.
+En esta sección describiremos cómo programar el ESP8266 usando el entorno Arduino. Si prefieres programar en MicroPython puedes consultar nuestra guía
+
+* [Programación ESP8266 con MicroPython](../Programación-ESP8266-con-MicroPython)
 
 # Comenzando con el IDE Arduino
 Antes de poder usar el IDE de Arduino con una placa ESP8266 necesitamos añadir las placas ESP8266 al gestor de placas (Arduino IDE Board Manager).
